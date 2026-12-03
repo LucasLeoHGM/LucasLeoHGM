@@ -34,7 +34,7 @@
 Sou estudante de **Análise e Desenvolvimento de Sistemas na CESAR School** (Recife) e já estudei **Software Engineering na Jala University**. Meu foco é o desenvolvimento **back-end**: construir serviços bem estruturados, testáveis e fáceis de manter.
 
 - Atuo em projetos acadêmicos em grupo, com versionamento, revisão de código e divisão de tarefas em tickets
-- Tenho experiência com **Java (Spring Boot)**, **Python** e **JavaScript/TypeScript**
+- Tenho experiência com **Java (Spring Boot)**, **Python**, **C** e **JavaScript/TypeScript**
 - Ministro aulas de robótica em um projeto social voltado a jovens em contexto socioeducativo
 - Gosto de problemas que unem back-end, dados e automação
 - Curto jogos e penso em ser game dev como hobby
