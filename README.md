@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=ff3860&center=true&vCenter=true&width=520&height=40&lines=Ol%C3%A1%2C+eu+sou+Lucas+Henrique;Estudante+de+ADS+na+CESAR+School;Java++Python++C;Game+dev+nas+horas+vagas" alt="Apresentação animada"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=ff3860&center=true&vCenter=true&width=520&height=40&lines=Ol%C3%A1%2C+eu+sou+Lucas+Henrique;Estudante+de+ADS+na+CESAR+School;Java,++Python,++C;Game+dev+nas+horas+vagas" alt="Apresentação animada"/></a>
 </p>
 
 <p align="center">
