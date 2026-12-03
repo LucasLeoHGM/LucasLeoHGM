@@ -1,4 +1,10 @@
-<h1 align="center">Lucas Henrique Gomes Medeiros</h1>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7957d5,100:ff3860&height=200&section=header&text=Lucas%20Henrique&fontSize=52&fontColor=7957d5&animation=fadeIn&fontAlignY=38&desc=Back-end%20Developer&descAlignY=60&descSize=20" alt="Lucas Henrique Gomes Medeiros"/>
+</div>
+
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=ff3860&center=true&vCenter=true&width=520&height=40&lines=Ol%C3%A1%2C+eu+sou+Lucas+Henrique;Estudante+de+ADS+na+CESAR+School;Java++Python++C;Game+dev+nas+horas+vagas" alt="Apresentação animada"/></a>
+</p>
 
 <p align="center">
   <strong>Estudante de Análise e Desenvolvimento de Sistemas · Foco em Back-end</strong><br/>
