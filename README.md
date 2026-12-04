@@ -77,7 +77,13 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na CESAR School** (Rec
 
 ## Estatísticas do GitHub
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasLeoHGM&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas"/>
+<p align="center">
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=LucasLeoHGM&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true" alt="Estatísticas do GitHub"/>
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=LucasLeoHGM&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=LucasLeoHGM&theme=github-dark-blue&hide_border=true" alt="Sequência de contribuições"/>
 </p>
 
 ## Contato
