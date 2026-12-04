@@ -86,7 +86,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na CESAR School** (Rec
   <img src="https://streak-stats.demolab.com/?user=LucasLeoHGM&theme=github-dark-blue&hide_border=true" alt="Sequência de contribuições"/>
 </p>
 
-### Minha cidade GitHub
+## Minha cidade GitHub
 
 <div align="center">
   <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="Cidade 3D isométrica das minhas contribuições"/>
