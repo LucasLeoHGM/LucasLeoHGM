@@ -94,7 +94,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na CESAR School** (Rec
 
 ## Contato
 
-Aberto a conversas sobre estágio, projetos e oportunidades em desenvolvimento back-end. O melhor canal é o [LinkedIn](https://linkedin.com/in/lucas-henrique-hgm)
+Aberto a conversas sobre estágio, projetos e oportunidades em desenvolvimento back-end. O melhor canal é o [LinkedIn].(https://linkedin.com/in/lucas-henrique-hgm)
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/LucasLeoHGM/LucasLeoHGM/output/snake.svg" alt="Snake animation" />
